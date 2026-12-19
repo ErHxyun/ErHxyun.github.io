@@ -7,6 +7,6 @@ github_username: ErHxyun # your GitHub user name
 scholar_userid: Gl9WyYsAAAAJ # your Google Scholar ID
 linkedin_username: xiyunhu-unc # your LinkedIn user name
 orcid_id: 0009-0000-1196-9552 # your ORCID ID
-rss_icon: true # comment this line to hide the RSS icon
+# rss_icon: true # comment this line to hide the RSS icon
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
