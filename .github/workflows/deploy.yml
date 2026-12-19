@@ -60,6 +60,11 @@ on:
 permissions:
   contents: write
 
+# Only the newest push to a branch deploys; an older run that finishes later would overwrite gh-pages with stale content.
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
