@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm Xiyun Hu, a senior undergraduate at the [University of North Carolina at Chapel Hill](https://www.unc.edu/), double majoring in **Computer Science and Statistics** with a minor in Neuroscience.
+I'm Xiyun Hu, a senior undergraduate at the [University of North Carolina at Chapel Hill](https://www.unc.edu/), double majoring in **Computer Science and Statistics**.
 
 My research broadly focuses on **AI and sensing for health**, with interests in multimodal and longitudinal data, human-state modeling, trustworthy agentic AI, and personalized digital health systems. I am particularly interested in how AI can reason over heterogeneous evidence from sensing, self-report, clinical data, and human interaction while preserving uncertainty, privacy, and individual differences.
 
